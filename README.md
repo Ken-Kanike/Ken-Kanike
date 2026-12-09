@@ -15,7 +15,7 @@
 </a>
 <img src="https://img.shields.io/github/followers/Ken-Kanike?label=NETWORK&style=for-the-badge&color=252525&labelColor=000000" alt="Followers" />
 <img src="https://img.shields.io/badge/PRODUCTION_SYSTEMS-30+-00D9FF?style=for-the-badge&labelColor=000000" alt="Projects" />
-<img src="https://img.shields.io/badge/HACKATHONS_WON-13_🏆-FFD700?style=for-the-badge&labelColor=000000" alt="Hackathons" />
+<img src="https://img.shields.io/badge/HACKATHONS_WON-14_🏆-FFD700?style=for-the-badge&labelColor=000000" alt="Hackathons" />
 
 </div>
 
