@@ -75,7 +75,7 @@ const junaid = {
 
 <td width="70%" valign="top">
 <h2>AI & Automation Intern</h2>
-<p>🗓️ <b>August 2026 – Ongoing</b></p>
+<p>🗓️ <b>August 2026 – September 2026</b></p>
 <p>
 Developing enterprise AI automation solutions with <b>Azure AI</b>, <b>AWS Bedrock</b>, <b>LLMs</b>, <b>RAG</b>, and advanced prompt engineering. Architecting <b>LangGraph multi-agent systems</b> with autonomous tool orchestration, persistent memory systems, and <b>Model Context Protocol (MCP)</b> integrations for automated intelligence workflows.
 </p>
